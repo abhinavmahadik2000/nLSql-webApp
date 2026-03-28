@@ -43,3 +43,4 @@ Thumbs.db
 *.tsbuildinfo
 coverage/
 .vercel
+backend/dataset/
